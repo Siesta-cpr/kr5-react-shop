@@ -28,5 +28,35 @@ export const products = [
     isAvailable: false,
     image: '/images/product-3.svg',
     description: 'Робот-пылесос для ежедневной уборки квартиры.'
+  },
+  {
+    id: 4,
+    title: 'Умная лампа LightSpace',
+    category: 'home',
+    price: 2990,
+    rating: 4.4,
+    isAvailable: true,
+    image: '/images/product-4.svg',
+    description: 'Лампа с регулировкой яркости и температуры света.'
+  },
+  {
+    id: 5,
+    title: 'Наушники SoundPro',
+    category: 'electronics',
+    price: 7990,
+    rating: 4.6,
+    isAvailable: true,
+    image: '/images/product-5.svg',
+    description: 'Беспроводные наушники с шумоподавлением.'
+  },
+  {
+    id: 6,
+    title: 'Портативная колонка BassBox',
+    category: 'electronics',
+    price: 5990,
+    rating: 4.3,
+    isAvailable: false,
+    image: '/images/product-6.svg',
+    description: 'Компактная колонка для дома и поездок.'
   }
 ];
