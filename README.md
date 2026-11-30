@@ -1,6 +1,38 @@
-# Контрольная работа №5
+# КР №5. SPA интернет-магазина на React
 
 Тема: «Компонентная frontend-разработка на React или Vue с подготовкой проекта к подключению backend API».
+
+## Студент
+
+ФИО: Осенний Илья Романович
+Группа: ЭФБО-13-25
+
+## Выбранный вариант
+
+React
+
+## Описание проекта
+
+Учебное SPA-приложение интернет-магазина, разработанное в рамках дисциплины «Фронтенд и бэкенд разработка».
+
+## Запуск проекта
+
+```bash
+npm install
+npm run dev
+```
+
+## Основные возможности
+
+- каталог товаров;
+- поиск;
+- фильтрация;
+- сортировка;
+- страница товара;
+- форма заявки;
+- маршрутизация;
+- страница 404;
+- подготовка к backend API.
 
 ## Практическая работа №19
 
@@ -172,18 +204,84 @@ GET /api/products/:id
 - данные;
 - повторная загрузка через `reloadKey`.
 
+## Практическая работа №24
+
+Тема: «React forms + Material UI: улучшение интерфейса, доступные формы, сообщения об ошибках и единый визуальный стиль приложения».
+
+Выполнено:
+
+- установлен Material UI;
+- установлены зависимости `@emotion/react`, `@emotion/styled`;
+- установлены иконки `@mui/icons-material`;
+- создана тема `src/theme/muiTheme.js`;
+- приложение обёрнуто в `ThemeProvider`;
+- подключён `CssBaseline`;
+- обновлён компонент `Header`;
+- обновлены карточки товаров;
+- обновлены элементы управления каталогом;
+- обновлена форма заявки;
+- ошибки формы выводятся через `error` и `helperText`;
+- сообщения формы выводятся через `Alert`;
+- состояния загрузки и ошибки отображаются через компоненты Material UI;
+- React Router и API-слой сохранены.
+
+## Использованные компоненты Material UI
+
+- `AppBar`
+- `Toolbar`
+- `Box`
+- `Stack`
+- `Card`
+- `CardContent`
+- `CardActions`
+- `CardMedia`
+- `Typography`
+- `Button`
+- `Chip`
+- `TextField`
+- `FormControl`
+- `InputLabel`
+- `Select`
+- `MenuItem`
+- `Alert`
+- `CircularProgress`
+- `Paper`
+- `Badge`
+
+## Примечание
+
+Material UI используется как слой интерфейсных компонентов. Логика приложения остаётся в React-компонентах, API-слое, утилитах и состоянии.
+
 ## Структура проекта
 
 ```text
 kr5-react-shop/
 ├── public/
+│   ├── images/
+│   └── products.json
 ├── src/
+│   ├── api/
+│   │   └── productsApi.js
 │   ├── components/
+│   │   ├── CatalogControls.jsx
+│   │   ├── FormField.jsx
 │   │   ├── Header.jsx
 │   │   ├── ProductCard.jsx
 │   │   └── ProductList.jsx
 │   ├── data/
 │   │   └── products.js
+│   ├── pages/
+│   │   ├── CartPage.jsx
+│   │   ├── CatalogPage.jsx
+│   │   ├── HomePage.jsx
+│   │   ├── NotFoundPage.jsx
+│   │   ├── OrderPage.jsx
+│   │   └── ProductPage.jsx
+│   ├── theme/
+│   │   └── muiTheme.js
+│   ├── utils/
+│   │   ├── formValidation.js
+│   │   └── productUtils.js
 │   ├── App.jsx
 │   ├── App.css
 │   ├── index.css
