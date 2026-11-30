@@ -39,6 +39,11 @@ function OrderPage() {
   const isFormValid = Object.keys(errors).length === 0;
 
   useEffect(() => {
+    if (Object.values(formData).every((value) => value === '')) {
+      localStorage.removeItem(ORDER_DRAFT_STORAGE_KEY);
+      return;
+    }
+
     localStorage.setItem(ORDER_DRAFT_STORAGE_KEY, JSON.stringify(formData));
   }, [formData]);
 
@@ -153,7 +158,7 @@ function OrderPage() {
           </Stack>
 
           {formMessage && (
-            <Alert severity={isFormValid ? 'success' : 'warning'}>
+            <Alert severity={isSubmitted ? 'warning' : 'success'}>
               {formMessage}
             </Alert>
           )}

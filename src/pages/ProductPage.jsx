@@ -42,7 +42,9 @@ function ProductPage() {
 
         setError(err.message || 'Не удалось загрузить товар.');
       } finally {
-        setIsLoading(false);
+        if (!controller.signal.aborted) {
+          setIsLoading(false);
+        }
       }
     }
 
