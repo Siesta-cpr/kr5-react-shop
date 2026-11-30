@@ -50,7 +50,9 @@ function CatalogPage() {
 
         setError(err.message || 'Не удалось загрузить товары.');
       } finally {
-        setIsLoading(false);
+        if (!controller.signal.aborted) {
+          setIsLoading(false);
+        }
       }
     }
 
